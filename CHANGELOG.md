@@ -2,6 +2,10 @@
 
 [← Back to the front page](README.md)
 
+## 0.30.9
+- Night vision colours the whole picture in Green, White and Red (before, the colour only showed on lights, and White / Red looked like Green).
+- Brightness slider now goes x1 to x16 (x8 = normal); the old top end just washed the screen out.
+
 ## 0.30.6
 - Night vision now turns the camera's brightness up (the 0.30.5 version only tinted the screen). Green, White and Red use the game's own night-vision filter (black-and-white, coloured, with grain); Bright just brightens. Brightness slider above NVG.
 - Spawning into your own soldier with a replay loaded unloads it and closes the replay screen (you were stuck).

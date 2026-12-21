@@ -72,7 +72,7 @@ Night operations can be too dark to follow. The **NVG** button cycles:
 - **Bright**: normal colours, just brighter
 - **Off**: normal
 
-How much brighter: the **- Brightness +** slider that appears above NVG while night vision is on (x1 to x64, 8 to start; kept between sessions).
+How much brighter: the **- Brightness +** slider that appears above NVG while night vision is on (x1 to x16, x8 is normal; kept between sessions).
 
 Only your own screen changes. It is kept between sessions (Settings → Night vision).
 
