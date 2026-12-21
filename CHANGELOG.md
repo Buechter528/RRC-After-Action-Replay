@@ -2,6 +2,12 @@
 
 [← Back to the front page](README.md)
 
+## 0.30.5
+- Recording names: `#aarrec start <name>`, `#aarrec name <name>`, `#aarrec rename <number> <name>`, `#aar rename <number> <name>`. The date and time stay at the front of the file name.
+- "Ready" is also written in your chat (for players with hints switched off).
+- **NVG** button: Green, White or Daylight. The replay is shown at midday light on your screen, with a tint.
+- A Game Master changing the time of day is recorded at once and replayed as a jump (new recordings).
+
 ## 0.30.4
 - Quieter logs: detail lines only with `#aar debug on`; the normal log keeps recordings, downloads, deletions, warnings and errors.
 - New setting **Delete recordings after** (Never by default; 7 to 90 days; server admins only) and `#aarrec cleanup`.

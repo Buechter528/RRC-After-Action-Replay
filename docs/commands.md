@@ -12,6 +12,9 @@ Game Masters and admins (also through RCON).
 | Command | Does |
 |---|---|
 | `#aarrec start` | Start recording |
+| `#aarrec start Op Thunder` | Start recording with an operation name in the file name (`2026-12-21_01-23-12_Op-Thunder.aar`) |
+| `#aarrec name Op Thunder` | Name the recording being made (this file now, and any later parts) |
+| `#aarrec rename <number> <name>` | Rename a saved recording on the server (number as in `#aar get`); its date and time stay at the front |
 | `#aarrec stop` | Save and stop |
 | `#aarrec status` | Recording or not, and for how long |
 | `#aarrec settings` | Show the recording settings |
@@ -37,6 +40,7 @@ Game Masters and admins.
 | `#aar list` | Recordings in your RRC_AAR folder |
 | `#aar load <number>` | Load one |
 | `#aar delete <number>` | Delete one from your PC |
+| `#aar rename <number> <name>` | Rename one on your PC |
 | `#aar unload` | Remove the replay |
 | `#aar status` | Where you are in the replay |
 

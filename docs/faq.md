@@ -46,6 +46,17 @@ Make sure the game sees it as a controller (it moves the normal Game Master came
 PlayStation controller, Steam Input can help. `#aar padtest`, a few button presses, then `#aar padtest`
 again writes what the replay saw to the log.
 
+### The time of day doesn't change in the replay
+Recordings made with 0.30.5 or later catch a Game Master changing the time straight away, and the
+replay jumps to it. Older recordings only noted the clock every 30 seconds, so a time change shows
+late, as a fast sweep.
+
+### It's too dark to see anything
+Use the **NVG** button (Green, White or Daylight). Only your screen changes.
+
+### I have hints switched off and missed "ready"
+The ready message is also written in your chat.
+
 ### My log is full of RRC AAR lines
 Debug mode is probably on. Type `#aar debug off`.
 

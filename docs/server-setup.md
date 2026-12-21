@@ -29,6 +29,7 @@ session (not a dedicated server) the host can do everything.
 ## Recording
 
 - `#aarrec start` starts recording, `#aarrec stop` saves and stops, `#aarrec status` shows how long it's been running.
+- Name it after the operation: `#aarrec start Op Thunder` gives `2026-12-21_01-23-12_Op-Thunder.aar`. `#aarrec name Op Thunder` names one that is already running; `#aarrec rename <number> <name>` renames a saved one. The date and time always stay at the front, so the list stays in order and old-recording cleanup still works.
 - The same commands work through RCON.
 - The file is saved every 2 seconds while recording, so a server crash loses at most 2 seconds.
 - When "Tell players start / stop" is on (default), every player gets a short notice when recording starts and stops.

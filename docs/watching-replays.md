@@ -20,7 +20,7 @@ Lists the recordings on the server you're connected to. Press **Refresh** if the
 
 - **Watch:** click a recording. It downloads in small pieces into memory only. You can see how far
   it is as a percentage on its row, in the top bar and on the line at the bottom of Files. When it
-  has arrived it says **Ready** (if you've left the replay screen, a game hint tells you). It doesn't
+  has arrived it says **Ready** and puts a line in your chat (plus a game hint, if you have hints on). It doesn't
   open by itself: click it again to open it. Nothing is saved: it is gone when you leave the server
   or the game. Works on PC, Xbox and PlayStation.
 - **Save** (PC only): keeps a copy in your profile folder, under **This PC**.
@@ -44,7 +44,7 @@ To watch a saved file you copied in by hand, put it in
 - **Time and timeline.** Click or drag to jump. Marks show kills (red), combat (orange) and vehicles (blue).
 - **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Head / Gun** (which first-person view; press for the next).
 - **Playback:** −30, −10, Play / Pause, +10, +30, and speed − / +.
-- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations).
+- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Off, Green, White, Daylight; see below).
 - **Unload** removes the replay.
 
 ### Units (left)
@@ -63,6 +63,15 @@ To watch a saved file you copied in by hand, put it in
 - **Own:** the soldier's view, with body, gun and scopes.
 - **Head:** only the head's view, nothing of the body.
 - **Gun:** a camera on the side of the rifle, looking along it.
+
+### Night vision
+
+Night operations can be too dark to follow. The **NVG** button cycles:
+- **Green** and **White**: the replay is shown at midday light, with a green or white phosphor tint
+- **Daylight**: midday light, no tint
+- **Off**: the recorded time of day again
+
+Only your own screen changes. It is kept between sessions (Settings → Night vision).
 
 ### Other buttons (top bar)
 - **Settings:** what gets recorded and how the replay looks ([Settings](settings.md)). Includes a
