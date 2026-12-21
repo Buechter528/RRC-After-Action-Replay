@@ -18,9 +18,11 @@ Open **Files** in the top bar. It has two sides.
 
 Lists the recordings on the server you're connected to. Press **Refresh** if the list is empty.
 
-- **Watch:** click a recording. It downloads in small pieces into memory only and opens by itself
-  when it has arrived. The line at the bottom of Files shows how far it is. Nothing is saved: it is
-  gone when you leave the server or the game. Works on PC, Xbox and PlayStation.
+- **Watch:** click a recording. It downloads in small pieces into memory only. You can see how far
+  it is as a percentage on its row, in the top bar and on the line at the bottom of Files. When it
+  has arrived it says **Ready** (if you've left the replay screen, a game hint tells you). It doesn't
+  open by itself: click it again to open it. Nothing is saved: it is gone when you leave the server
+  or the game. Works on PC, Xbox and PlayStation.
 - **Save** (PC only): keeps a copy in your profile folder, under **This PC**.
 - **Delete** (server admins only): press it, then **Sure?** within 4 seconds. Deletes it on the
   server for everyone.

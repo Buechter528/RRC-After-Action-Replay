@@ -25,6 +25,10 @@ recordings (they're in its profile folder under `RRC_AAR`).
 ### "The server is already sending 2 recordings"
 The server sends at most two at once to keep it smooth. Try again in a little while.
 
+### How do I know a Watch is still downloading?
+Its row in Files → Server shows the percentage, and so do the top bar and the line at the bottom of
+Files. When it's done it says **Ready**; outside the replay screen you get a game hint. Click it to open it.
+
 ### A Watch stopped part way
 Watching stops past 80 MB on console (150 MB on PC), or if you leave the server. Use a shorter
 recording, or Save it on a PC.

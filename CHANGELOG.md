@@ -5,6 +5,7 @@
 ## 0.30.4
 - Quieter logs: detail lines only with `#aar debug on`; the normal log keeps recordings, downloads, deletions, warnings and errors.
 - New setting **Delete recordings after** (Never by default; 7 to 90 days; server admins only) and `#aarrec cleanup`.
+- Watch and Save show progress in % and no longer open by themselves: they say **Ready** (and a hint appears outside the replay screen); click to open.
 - Connected to a server, the **Recording** column of Settings shows and changes the server's settings (Game Masters and admins, checked and logged by the server).
 
 ## 0.30.3
