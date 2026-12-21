@@ -5,6 +5,7 @@
 ## 0.30.6
 - Night vision now turns the camera's brightness up (the 0.30.5 version only tinted the screen). Modes: Green, White, Bright. `#aar tune nvggain` sets how much.
 - Spawning into your own soldier with a replay loaded unloads it and closes the replay screen (you were stuck).
+- Files shows each recording's number (the one the rename commands take) and is wide enough for whole names.
 
 ## 0.30.5
 - Recording names: `#aarrec start <name>`, `#aarrec name <name>`, `#aarrec rename <number> <name>`, `#aar rename <number> <name>`. The date and time stay at the front of the file name.

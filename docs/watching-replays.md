@@ -16,7 +16,7 @@ Open **Files** in the top bar. It has two sides.
 
 ### Server (Game Masters and admins)
 
-Lists the recordings on the server you're connected to. Press **Refresh** if the list is empty.
+Lists the recordings on the server you're connected to, numbered as in `#aar get` (so `#aarrec rename 3 Op Thunder` renames number 3). Press **Refresh** if the list is empty.
 
 - **Watch:** click a recording. It downloads in small pieces into memory only. You can see how far
   it is as a percentage on its row, in the top bar and on the line at the bottom of Files. When it
@@ -32,7 +32,7 @@ Chat works too: `#aar watch latest`, `#aar watch 3`, `#aar get latest` (save), `
 ### This PC
 
 Recordings in your own `profile/RRC_AAR` folder (saved ones, ones you copied in, and ones recorded in
-a local session), plus the one you're watching from the server. Click one to load it. **Delete** asks
+a local session), plus the one you're watching from the server, numbered as in `#aar list` (for `#aar load`, `#aar rename`). Click one to load it. **Delete** asks
 for **Sure?** first.
 
 To watch a saved file you copied in by hand, put it in
