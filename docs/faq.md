@@ -52,7 +52,7 @@ replay jumps to it. Older recordings only noted the clock every 30 seconds, so a
 late, as a fast sweep.
 
 ### It's too dark to see anything
-Use the **NVG** button (Green, White, Red or Bright). Only your screen changes. Still too dark or too
+Use the **NVG** button. Only your screen changes. Still too dark or too
 bright: use the **- Brightness +** slider above NVG.
 
 ### I spawned in while a replay was loaded

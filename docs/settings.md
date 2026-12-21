@@ -52,6 +52,6 @@ On / off settings take `on` or `off`, e.g. `#aarrec set weather off`. Times are 
 | Show who killed whom | On |
 | Name tags | Off (also the **Names** button) |
 | Time of day and weather | On (your own time and weather come back when you unload) |
-| Night vision | Off. Green / White / Red: the game's night-vision filter on your screen only. Bright: brighter, normal colours. Also the **NVG** button; the slider above it sets how bright |
+| Night vision | Off / On. On: a brighter picture, normal colours, your screen only. Also the **NVG** button; the slider above it sets how bright |
 | Doors and gates | On (doors go back as they were when you unload) |
 | Shot and grenade paths | Off (also the **Paths** button) |
