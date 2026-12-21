@@ -3,8 +3,8 @@
 [← Back to the front page](README.md)
 
 ## 0.30.9
-- NVG is now simply on / off: a brighter picture for night replays. The Green / White / Red goggle colours are shelved for a later version.
-- Brightness slider goes x0.25 to x16 (x8 to start).
+- NVG: Bright, Green, White (slightly blue) and Red. The colours cover the whole view, not just the lights.
+- Brightness slider: x1 is normal (x0.1 to x8). Day and night keep separate settings.
 
 ## 0.30.6
 - Night vision now turns the camera's brightness up (the 0.30.5 version only tinted the screen). Green, White and Red use the game's own night-vision filter (black-and-white, coloured, with grain); Bright just brightens. Brightness slider above NVG.

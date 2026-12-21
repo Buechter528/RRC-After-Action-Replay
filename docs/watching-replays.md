@@ -44,7 +44,7 @@ To watch a saved file you copied in by hand, put it in
 - **Time and timeline.** Click or drag to jump. Marks show kills (red), combat (orange) and vehicles (blue).
 - **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Head / Gun** (which first-person view; press for the next).
 - **Playback:** −30, −10, Play / Pause, +10, +30, and speed − / +.
-- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision on / off; see below).
+- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Bright, Green, White, Red; see below).
 - **Unload** removes the replay.
 
 ### Units (left)
@@ -66,11 +66,12 @@ To watch a saved file you copied in by hand, put it in
 
 ### Night vision
 
-Night operations can be too dark to follow. The **NVG** button turns night vision on or off: on makes the picture brighter, in normal colours.
+Night operations can be too dark to follow. The **NVG** button cycles:
+- **Bright**: brighter, normal colours
+- **Green**, **White**, **Red**: brighter, with a goggle colour over the whole view (White is slightly blue)
+- **Off**: normal
 
-How much brighter: the **- Brightness +** slider that appears above NVG while night vision is on (x0.25 to x16, x8 to start; kept between sessions).
-
-Green / white / red goggle colours are planned for a later version.
+How bright: the **- Brightness +** slider that appears above NVG while night vision is on. x1 is normal (x0.1 to x8). Day and night each keep their own setting, so a night replay and a day replay both start looking right.
 
 Only your own screen changes. It is kept between sessions (Settings → Night vision).
 
