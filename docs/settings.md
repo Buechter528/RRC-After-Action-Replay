@@ -5,8 +5,11 @@
 Change them with the **Settings** button in the replay screen (click a value to change it), or on
 the server with `#aarrec set <setting> <value>`. They're kept in `profile/RRC_AAR/settings.txt`.
 
-The recording settings that count are the ones **where the recording is made**: on a dedicated server,
-the server's settings (change them with `#aarrec set`).
+The recording settings that count are the ones **where the recording is made**. When you're connected
+to a server as Game Master or admin, the **Recording** column of the Settings panel shows and changes
+**the server's** settings (its heading says "Recording on the server"). The server checks who is
+asking and logs every change. In a local session the column changes your own settings. The
+**Replay** column is always your own.
 
 ## Recording (used from the next recording)
 
