@@ -1,0 +1,32 @@
+# Changelog
+
+[← Back to the front page](README.md)
+
+## 0.30.4
+- Quieter logs: detail lines only with `#aar debug on`; the normal log keeps recordings, downloads, deletions, warnings and errors.
+- New setting **Delete recordings after** (Never by default; 7 to 90 days; server admins only) and `#aarrec cleanup`.
+
+## 0.30.3
+- Controller: A no longer opens the unit search box.
+
+## 0.30.2
+- Files → Server → **Delete** for server admins (refused while recording or sending, logged on the server). **Save** has its own button.
+
+## 0.30.1
+- Controller: the sticks fly the camera while the menu is open too; the menu frame moves with the D-pad.
+- Bottom bar shows and switches the first-person view (**POV: Own / Head / Gun**).
+
+## 0.30.0
+- **Watch** server recordings without saving them (memory only, works on Xbox and PlayStation).
+- Files → **This PC / Server**, with Watch and Save.
+- Server downloads are Game Masters and admins only; consoles can't Save; at most 2 downloads at once.
+
+## 0.29.x
+- Xbox and PlayStation controller support: Game Master's camera controls, replay buttons, menu navigation like the game's own menus, a controller page in Keys, `#aar padtest`.
+
+## 0.28.x
+- New replay screen: top bar, units and events panels, bottom bar with timeline marks, camera modes and playback.
+- Settings in two columns, **Menu size** slider (70 to 130 %), Keys panel restyled, Unload on the bottom bar.
+- Gear fitted to gear (pouches, plates, NVGs, holsters) shows on the right part of the soldier.
+- Modded helicopter rotors turn the right way; drone propellers spin.
+- Emplacements and mortar pits, static weapon fire and sound, TOW and other missile launch sounds.
