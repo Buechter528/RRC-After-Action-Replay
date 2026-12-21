@@ -2,10 +2,14 @@
 
 [← Back to the front page](README.md)
 
+## 0.30.6
+- Night vision now turns the camera's brightness up (the 0.30.5 version only tinted the screen). Modes: Green, White, Bright. `#aar tune nvggain` sets how much.
+- Spawning into your own soldier with a replay loaded unloads it and closes the replay screen (you were stuck).
+
 ## 0.30.5
 - Recording names: `#aarrec start <name>`, `#aarrec name <name>`, `#aarrec rename <number> <name>`, `#aar rename <number> <name>`. The date and time stay at the front of the file name.
 - "Ready" is also written in your chat (for players with hints switched off).
-- **NVG** button: Green, White or Daylight. The replay is shown at midday light on your screen, with a tint.
+- **NVG** button (first version).
 - A Game Master changing the time of day is recorded at once and replayed as a jump (new recordings).
 
 ## 0.30.4

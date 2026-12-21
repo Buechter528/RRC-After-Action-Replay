@@ -44,7 +44,7 @@ To watch a saved file you copied in by hand, put it in
 - **Time and timeline.** Click or drag to jump. Marks show kills (red), combat (orange) and vehicles (blue).
 - **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Head / Gun** (which first-person view; press for the next).
 - **Playback:** −30, −10, Play / Pause, +10, +30, and speed − / +.
-- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Off, Green, White, Daylight; see below).
+- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Off, Green, White, Bright; see below).
 - **Unload** removes the replay.
 
 ### Units (left)
@@ -66,10 +66,13 @@ To watch a saved file you copied in by hand, put it in
 
 ### Night vision
 
-Night operations can be too dark to follow. The **NVG** button cycles:
-- **Green** and **White**: the replay is shown at midday light, with a green or white phosphor tint
-- **Daylight**: midday light, no tint
-- **Off**: the recorded time of day again
+Night operations can be too dark to follow. The **NVG** button turns the camera's brightness up and
+cycles:
+- **Green** and **White**: brighter, with a light green or white phosphor tint
+- **Bright**: brighter, no tint
+- **Off**: normal
+
+How much brighter: `#aar tune nvggain 8` (higher = brighter, 8 is the default).
 
 Only your own screen changes. It is kept between sessions (Settings → Night vision).
 

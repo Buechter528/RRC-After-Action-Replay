@@ -52,6 +52,6 @@ On / off settings take `on` or `off`, e.g. `#aarrec set weather off`. Times are 
 | Show who killed whom | On |
 | Name tags | Off (also the **Names** button) |
 | Time of day and weather | On (your own time and weather come back when you unload) |
-| Night vision | Off. Green / White / Daylight: the replay is shown at midday light on your screen only, with a green or white tint (Daylight: no tint). Also the **NVG** button |
+| Night vision | Off. Green / White / Bright: the camera's brightness turned up on your screen only, with a light green or white tint (Bright: no tint). Also the **NVG** button; `#aar tune nvggain` sets how much |
 | Doors and gates | On (doors go back as they were when you unload) |
 | Shot and grenade paths | Off (also the **Paths** button) |

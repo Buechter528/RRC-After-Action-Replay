@@ -52,7 +52,12 @@ replay jumps to it. Older recordings only noted the clock every 30 seconds, so a
 late, as a fast sweep.
 
 ### It's too dark to see anything
-Use the **NVG** button (Green, White or Daylight). Only your screen changes.
+Use the **NVG** button (Green, White or Bright). Only your screen changes. Still too dark or too
+bright: `#aar tune nvggain 16` (or lower, e.g. 4).
+
+### I spawned in while a replay was loaded
+The replay unloads itself and closes when you go into your own soldier, so you can play. Load it again
+from `#aar` when you're back in Game Master.
 
 ### I have hints switched off and missed "ready"
 The ready message is also written in your chat.
