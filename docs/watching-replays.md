@@ -66,10 +66,10 @@ To watch a saved file you copied in by hand, put it in
 
 ### Night vision
 
-Night operations can be too dark to follow. The **NVG** button turns the camera's brightness up and
-cycles:
-- **Green** and **White**: brighter, with a light green or white phosphor tint
-- **Bright**: brighter, no tint
+Night operations can be too dark to follow. The **NVG** button cycles:
+- **Green**, **White**, **Red**: the game's own night-vision filter. The picture turns black-and-white,
+  then coloured like a phosphor tube, with grain.
+- **Bright**: normal colours, just brighter
 - **Off**: normal
 
 How much brighter: the **- Brightness +** slider that appears above NVG while night vision is on (x1 to x64, 8 to start; kept between sessions).
