@@ -2,7 +2,7 @@
 
 [← Back to the front page](README.md)
 
-## 0.30.9
+## 0.32.3
 - NVG: Bright, Green, White (slightly blue) and Red. The colours cover the whole view, not just the lights.
 - Brightness slider: x1 is normal (x0.1 to x8). Day and night keep separate settings.
 
