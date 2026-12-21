@@ -53,7 +53,7 @@ late, as a fast sweep.
 
 ### It's too dark to see anything
 Use the **NVG** button (Green, White or Bright). Only your screen changes. Still too dark or too
-bright: `#aar tune nvggain 16` (or lower, e.g. 4).
+bright: use the **- Brightness +** slider above NVG.
 
 ### I spawned in while a replay was loaded
 The replay unloads itself and closes when you go into your own soldier, so you can play. Load it again

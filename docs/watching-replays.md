@@ -72,7 +72,7 @@ cycles:
 - **Bright**: brighter, no tint
 - **Off**: normal
 
-How much brighter: `#aar tune nvggain 8` (higher = brighter, 8 is the default).
+How much brighter: the **- Brightness +** slider that appears above NVG while night vision is on (x1 to x64, 8 to start; kept between sessions).
 
 Only your own screen changes. It is kept between sessions (Settings → Night vision).
 
