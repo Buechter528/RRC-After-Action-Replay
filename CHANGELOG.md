@@ -2,13 +2,15 @@
 
 [← Back to the front page](README.md)
 
+## 0.32.5
+- Rappelling, fast-roping and ladders: the stand-in now follows the recording straight up or down (it used to wait at the top, then jump).
+- Fixed: watching on a server, a gadget the kit didn't have could float in the air above the soldier. It now shows in his hand.
+- Fixed: typing in the Console also showed a typing cursor in the unit search box.
+
 ## 0.32.4
 - Tools in the left hand (map, compass, E-tool...) now play the real hold animation. The stand-in puts its rifle on its back first, as the game does.
 - Fixed: a map (or other gadget) could stay stuck in the hand while running or aiming.
 - Fixed: put-away gadgets could fall to the ground in the replay.
-- Rappelling, fast-roping and ladders: the stand-in now follows the recording straight up or down (it used to wait at the top, then jump).
-- Fixed: watching on a server, a gadget the kit didn't have could float in the air above the soldier. It now shows in his hand.
-- Fixed: typing in the Console also showed a typing cursor in the unit search box.
 
 ## 0.32.3
 - POV styles Own / Invis (was Head) / Helmet (new: camera on the side of the helmet, turns and tilts with the head) and Gun camera (now locked to the gun): panel above POV for position (Up / Fwd / Side), FOV and Reset.
