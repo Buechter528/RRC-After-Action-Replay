@@ -27,7 +27,10 @@ Lists the recordings on the server you're connected to, numbered as in `#aar get
 - **Delete** (server admins only): press it, then **Sure?** within 4 seconds. Deletes it on the
   server for everyone.
 
-Chat works too: `#aar watch latest`, `#aar watch 3`, `#aar get latest` (save), `#aar get status`.
+Picked the wrong one? **Stop download** appears in the top bar while a Watch or Save is running.
+It stops straight away and keeps nothing of it.
+
+Chat works too: `#aar watch latest`, `#aar watch 3`, `#aar get latest` (save), `#aar get status`, `#aar get stop`.
 
 ### This PC
 
@@ -63,6 +66,10 @@ To watch a saved file you copied in by hand, put it in
 - **Own:** the soldier's view, with body, gun and scopes.
 - **Head:** only the head's view, nothing of the body.
 - **Gun:** a camera on the side of the rifle, looking along it.
+
+With **Head** or **Gun**, a small panel above the POV button moves the camera: **Up**, **Fwd** and
+**Side**, 2 cm per press, and **Reset**. Use it to put a helmet cam on the side of the helmet, or the
+gun cam where you like it. Head and Gun keep their own positions between sessions.
 
 ### Night vision
 

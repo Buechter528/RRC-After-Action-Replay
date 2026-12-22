@@ -31,6 +31,7 @@ Game Masters and admins.
 | `#aar watch latest` / `watch <number>` / `watch <name>` | Watch one without saving (PC and console) |
 | `#aar get latest` / `get <number>` / `get <name>` | Save one to your PC |
 | `#aar get status` | How the download is going |
+| `#aar get stop` | Stop the running download (nothing is kept) |
 
 ## Your own recordings
 
