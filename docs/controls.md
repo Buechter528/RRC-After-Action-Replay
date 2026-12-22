@@ -11,7 +11,7 @@ when you're using a controller.
 | Key | Does |
 |---|---|
 | Space | Play / pause |
-| Home | Leave the replay screen |
+| Home | Leave the replay screen; in Game Master, with a replay loaded, Home opens it again (Game Master's own Home action also fires: rebind it in Controls if you like) |
 | H, Delete or Insert | Hide / show all panels |
 | Click / drag the timeline | Jump to that moment |
 | Mouse wheel on the timeline | Back / forward 5 s |
