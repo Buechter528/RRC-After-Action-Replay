@@ -86,6 +86,9 @@ half its size:
 A normal server sends far more than this in game traffic, so even Fast is light. If you ever see lag
 during a download, set it to Slow: `#aarrec set dlspeed slow`.
 
+**Real example:** a 66.7 MB recording took about 7–8 minutes to Watch on Fast. Normal takes about
+twice as long, and Slow about four times as long. Smaller files (use "New file every") are ready sooner.
+
 ## Logs
 
 The mod keeps the server log quiet. It writes:

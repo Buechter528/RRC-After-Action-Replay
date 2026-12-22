@@ -29,6 +29,11 @@ The server sends at most two at once to keep it smooth. Try again in a little wh
 Its row in Files → Server shows the percentage, and so do the top bar and the line at the bottom of
 Files. When it's done it says **Ready**; outside the replay screen you get a game hint. Click it to open it.
 
+### How long does a Watch take?
+It depends on the file size and the server's download speed setting. For example, a 66.7 MB recording
+took about 7–8 minutes on Fast. Normal takes about twice as long. Split long operations with
+"New file every" so each part is ready sooner.
+
 ### A Watch stopped part way
 Watching stops past 80 MB on console (150 MB on PC), or if you leave the server. Use a shorter
 recording, or Save it on a PC.
