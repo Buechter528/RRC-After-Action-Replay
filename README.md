@@ -68,7 +68,7 @@ See [Watching a replay](docs/watching-replays.md).
 - Tank tracks don't move in the replay (the tank drives, the tracks stay still).
 - SAGE ejection seats aren't shown.
 - Bipod resting and gun mounting are approximate.
-- Tools in the left hand (map, rangefinder, E-tool, camera...) show in the hand, but without the hold animation. Future project.
+- Tools in the left hand (map, compass, E-tool...) use the hold animation; if the game ever refuses one, the item still shows in the hand, without the animation.
 - Typing (unit search, command line) needs a keyboard; on a controller everything else works.
 - Watching from the server is capped at 80 MB on console (150 MB on PC). Split long operations into smaller files.
 
