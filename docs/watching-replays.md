@@ -45,7 +45,7 @@ To watch a saved file you copied in by hand, put it in
 
 ### Bottom bar
 - **Time and timeline.** Click or drag to jump. Marks show kills (red), combat (orange) and vehicles (blue).
-- **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Head / Gun** (which first-person view; press for the next).
+- **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Helmet / Gun** (which first-person view; press for the next).
 - **Playback:** −30, −10, Play / Pause, +10, +30, and speed − / +.
 - **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Bright, Green, White, Red; see below).
 - **Unload** removes the replay.
@@ -64,12 +64,12 @@ To watch a saved file you copied in by hand, put it in
 
 ### First-person views
 - **Own:** the soldier's view, with body, gun and scopes.
-- **Head:** only the head's view, nothing of the body.
-- **Gun:** a camera on the side of the rifle, looking along it.
+- **Helmet:** a camera on the side of the helmet, like a helmet cam.
+- **Gun:** a camera on the side of the rifle, locked to it, looking along it.
 
-With **Head** or **Gun**, a small panel above the POV button moves the camera: **Up**, **Fwd** and
-**Side**, 2 cm per press, and **Reset**. Use it to put a helmet cam on the side of the helmet, or the
-gun cam where you like it. Head and Gun keep their own positions between sessions.
+With **Helmet** or **Gun**, a small panel above the POV button sets the camera: **Up**, **Fwd** and
+**Side** (2 cm per press), **FOV** (5 degrees per press) and **Reset**. Helmet and Gun keep their own
+settings between sessions.
 
 ### Night vision
 

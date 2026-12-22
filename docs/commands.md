@@ -62,7 +62,7 @@ Game Masters and admins.
 | `#aar follow <number>` | 3rd person on a unit |
 | `#aar pov <number or name>` | First person on a unit |
 | `#aar free` | Free camera |
-| `#aar povstyle normal / head / gun` | Which first-person view |
+| `#aar povstyle normal / helmet / gun` | Which first-person view |
 | `#aar camlock` | 3rd person: keep the camera angle as the unit turns (again to switch off) |
 | `#aar find <name>` | Show only units whose name contains that (`#aar find` clears it) |
 
