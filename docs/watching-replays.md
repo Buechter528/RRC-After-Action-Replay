@@ -45,7 +45,7 @@ To watch a saved file you copied in by hand, put it in
 
 ### Bottom bar
 - **Time and timeline.** Click or drag to jump. Marks show kills (red), combat (orange) and vehicles (blue).
-- **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Helmet / Gun** (which first-person view; press for the next).
+- **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Invis / Helmet / Gun** (which first-person view; press for the next).
 - **Playback:** −30, −10, Play / Pause, +10, +30, and speed − / +.
 - **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Bright, Green, White, Red; see below).
 - **Unload** removes the replay.
@@ -64,7 +64,8 @@ To watch a saved file you copied in by hand, put it in
 
 ### First-person views
 - **Own:** the soldier's view, with body, gun and scopes.
-- **Helmet:** a camera on the side of the helmet, like a helmet cam.
+- **Invis:** the view from the head, with the soldier hidden.
+- **Helmet:** a camera on the side of the helmet, like a helmet cam (the soldier shows).
 - **Gun:** a camera on the side of the rifle, locked to it, looking along it.
 
 With **Helmet** or **Gun**, a small panel above the POV button sets the camera: **Up**, **Fwd** and
