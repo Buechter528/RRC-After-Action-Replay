@@ -2,6 +2,11 @@
 
 [← Back to the front page](README.md)
 
+## 0.32.4
+- Tools in the left hand (map, compass, E-tool...) now play the real hold animation. The stand-in puts its rifle on its back first, as the game does.
+- Fixed: a map (or other gadget) could stay stuck in the hand while running or aiming.
+- Fixed: put-away gadgets could fall to the ground in the replay.
+
 ## 0.32.3
 - POV styles Own / Invis (was Head) / Helmet (new: camera on the side of the helmet, turns and tilts with the head) and Gun camera (now locked to the gun): panel above POV for position (Up / Fwd / Side), FOV and Reset.
 - Stop download button in the top bar (and `#aar get stop`).
