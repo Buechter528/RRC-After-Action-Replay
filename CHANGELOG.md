@@ -2,6 +2,13 @@
 
 [← Back to the front page](README.md)
 
+## 0.32.8
+- Console: Enter now runs the command in the released game (it only worked in Workbench).
+- Home in Game Master, with a replay loaded, opens the replay screen again.
+- Fixed: items carried in pockets (a map put away, the rappel kit's parts) showed on the ground at the soldier's feet.
+- Watching on a server: gadgets the kit didn't have show in the hand (they used to float or drop).
+- Rappelling: the soldier stays on the rope while going up or down (less bouncing).
+
 ## 0.32.5
 - Rappelling, fast-roping and ladders: the stand-in now follows the recording straight up or down (it used to wait at the top, then jump).
 - Fixed: watching on a server, a gadget the kit didn't have could float in the air above the soldier. It now shows in his hand.
