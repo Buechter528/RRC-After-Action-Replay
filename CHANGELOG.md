@@ -1,6 +1,6 @@
 # Changelog
 
-[← Back to the front page](README.md)
+[← Back to the front page](README.md) · [Full developer history](docs/history.md)
 
 ## 0.33.1
 - **Controls tab:** change the replay's keys in Settings > Controls > RRC After Action Replay. The Keys panel in the replay shows your own bindings.
