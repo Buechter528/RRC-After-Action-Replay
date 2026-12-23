@@ -2,6 +2,14 @@
 
 [← Back to the front page](README.md)
 
+## 0.33.1
+- **Controls tab:** change the replay's keys in Settings > Controls > RRC After Action Replay. The Keys panel in the replay shows your own bindings.
+- **Freeze soldiers when paused** (setting, on): paused, every soldier holds perfectly still, no breathing sway. Good for screenshots. Also `#aar freeze on/off`.
+- **No breathing** (setting, on): no breathing or voices from soldiers while paused, and the dead are always quiet. Also `#aar quiet on/off`.
+- **Detail: Ultra** (recording setting): soldiers recorded 20 times a second instead of 10, for smoother aim and gunplay. Bigger files and slower downloads.
+- `#aar` and the replay menu are now **Game Masters and admins only**. Anyone else gets a short message and nothing of the replay runs for them; if the rights go while watching, the replay unloads.
+- Slow replays are logged (debug off too) with where the time goes, to track down lag in big recordings.
+
 ## 0.32.8
 - Console: Enter now runs the command in the released game (it only worked in Workbench).
 - Home in Game Master, with a replay loaded, opens the replay screen again.

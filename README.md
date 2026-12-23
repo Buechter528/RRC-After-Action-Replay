@@ -31,7 +31,7 @@ Built for the **Regimental Reconnaissance Company (RRC)**, open to any unit.
 **Gets recordings to you**
 - **Watch** a recording straight from the server, no saving needed. Made for Xbox and PlayStation as well as PC.
 - **Save** a copy to keep (PC).
-- Only Game Masters and admins can list or download recordings; only server admins can delete them.
+- Only Game Masters and admins can use the replay (`#aar`, the replay menu) or list and download recordings; only server admins can delete them.
 
 **Controls**
 - Mouse and keyboard, or an Xbox / PlayStation controller with Game Master's own camera controls

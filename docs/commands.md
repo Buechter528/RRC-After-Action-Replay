@@ -63,6 +63,8 @@ Game Masters and admins.
 | `#aar pov <number or name>` | First person on a unit |
 | `#aar free` | Free camera |
 | `#aar povstyle normal / invis / helmet / gun` | Which first-person view |
+| `#aar freeze on` / `off` | Paused: soldiers hold perfectly still (setting "Freeze soldiers when paused") |
+| `#aar quiet on` / `off` | No breathing or voices from soldiers while paused, nor from the dead |
 | `#aar camlock` | 3rd person: keep the camera angle as the unit turns (again to switch off) |
 | `#aar find <name>` | Show only units whose name contains that (`#aar find` clears it) |
 

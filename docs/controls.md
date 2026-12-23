@@ -5,6 +5,9 @@
 The **Keys** button in the replay screen shows all of these in game. It opens on the controller page
 when you're using a controller.
 
+**Change the keys:** Settings > Controls > **RRC After Action Replay** (from the main menu or the pause
+menu). The Keys panel then shows your own bindings. The keys below are the defaults.
+
 ## Keyboard and mouse
 
 ### General

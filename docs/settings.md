@@ -31,7 +31,7 @@ asking and logs every change. In a local session the column changes your own set
 | Scope zoom level | `zoom` | On | Zoom of variable scopes |
 | Vehicle parts broken | `vparts` | On | Rotor blades, wheels, tyres and tracks breaking |
 | Tell players start / stop | `notice` | On | A short on-screen notice for everyone |
-| Detail | `detail` | High | High / Normal / Low: how often units are sampled |
+| Detail | `detail` | High | Ultra / High / Normal / Low: how often units are sampled. Ultra = soldiers 20 times a second (smoother aim, bigger files) |
 | New file every | `split` | One file | 15 / 30 / 45 / 60 minutes |
 | Stop recording after | `limit` | No limit | 30 minutes to 3 hours |
 | Download speed (server) | `dlspeed` | Normal | Slow / Normal / Fast (18 / 36 / 72 KB/s per download) |
@@ -55,3 +55,5 @@ On / off settings take `on` or `off`, e.g. `#aarrec set weather off`. Times are 
 | Night vision | Off / Bright / Green / White / Red, your screen only. Also the **NVG** button; the slider above it sets how bright |
 | Doors and gates | On (doors go back as they were when you unload) |
 | Shot and grenade paths | Off (also the **Paths** button) |
+| Freeze soldiers when paused | On (paused, soldiers hold perfectly still: no breathing sway) |
+| No breathing (paused, dead) | On (no breathing or voices while paused; the dead always quiet) |
