@@ -2,6 +2,9 @@
 
 [← Back to the front page](README.md) · [Full developer history](docs/history.md)
 
+## 0.33.4
+- "Delete recordings after" now defaults to **30 days on a dedicated server**, so a server doesn't fill its disk. On a PC it stays **Never**, because the same folder holds your own saved downloads. A server that already saved this setting keeps its value (`#aarrec set keepdays 30` to change it).
+
 ## 0.33.3
 - **Sky button** (bottom right): the recorded time of day and weather on or off. Off gives you your own session's time and weather, which you can change in Game Master (shoot a night op in daylight). Same as the "Time of day and weather" setting.
 - **Fixed:** replays now show the recorded time of day. Before, only the weather and wind came through and the clock stayed at your session's time. Works for old recordings too.

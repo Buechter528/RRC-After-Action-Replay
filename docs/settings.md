@@ -35,7 +35,7 @@ asking and logs every change. In a local session the column changes your own set
 | New file every | `split` | One file | 15 / 30 / 45 / 60 minutes |
 | Stop recording after | `limit` | No limit | 30 minutes to 3 hours |
 | Download speed (server) | `dlspeed` | Normal | Slow / Normal / Fast (18 / 36 / 72 KB/s per download) |
-| Delete recordings after | `keepdays` | Never | 7 / 14 / 30 / 60 / 90 days. **Server admins only.** See [Server setup](server-setup.md) |
+| Delete recordings after | `keepdays` | 30 days on a dedicated server, Never on a PC | Never / 7 / 14 / 30 / 60 / 90 days (Never on a PC because the same folder holds your own saved downloads). **Server admins only.** See [Server setup](server-setup.md) |
 
 On / off settings take `on` or `off`, e.g. `#aarrec set weather off`. Times are in minutes:
 `#aarrec set split 30`, `#aarrec set limit 0` (no limit).
