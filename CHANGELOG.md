@@ -2,6 +2,11 @@
 
 [← Back to the front page](README.md) · [Full developer history](docs/history.md)
 
+## 0.33.3
+- **Sky button** (bottom right): the recorded time of day and weather on or off. Off gives you your own session's time and weather, which you can change in Game Master (shoot a night op in daylight). Same as the "Time of day and weather" setting.
+- **Fixed:** replays now show the recorded time of day. Before, only the weather and wind came through and the clock stayed at your session's time. Works for old recordings too.
+- Night vision and weather code moved into its own file (no change in game).
+
 ## 0.33.2
 - **Controls tab:** change the replay's keys in Settings > Controls > RRC After Action Replay. The Keys panel in the replay shows your own bindings.
 - **Freeze soldiers when paused** (setting, on): paused, every soldier holds perfectly still, no breathing sway. Good for screenshots. Also `#aar freeze on/off`.

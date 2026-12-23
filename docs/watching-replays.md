@@ -47,7 +47,7 @@ To watch a saved file you copied in by hand, put it in
 - **Time and timeline.** Click or drag to jump. Marks show kills (red), combat (orange) and vehicles (blue).
 - **Camera:** Free, 3rd, POV, Lock, and **POV: Own / Invis / Helmet / Gun** (which first-person view; press for the next).
 - **Playback:** −30, −10, Play / Pause, +10, +30, and speed − / +.
-- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Bright, Green, White, Red; see below).
+- **Show:** Tracers, Names (name tags), Paths (shot lines and grenade arcs), Anim (walking animations), **NVG** (night vision: Bright, Green, White, Red; see below), **Sky** (the recorded time of day and weather on or off: switch it off to use your own, which you can change in Game Master, say for daylight photos of a night op).
 - **Unload** removes the replay.
 
 ### Units (left)
