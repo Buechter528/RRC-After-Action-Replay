@@ -2,7 +2,7 @@
 
 [← Back to the front page](README.md) · [Full developer history](docs/history.md)
 
-## 0.33.1
+## 0.33.2
 - **Controls tab:** change the replay's keys in Settings > Controls > RRC After Action Replay. The Keys panel in the replay shows your own bindings.
 - **Freeze soldiers when paused** (setting, on): paused, every soldier holds perfectly still, no breathing sway. Good for screenshots. Also `#aar freeze on/off`.
 - **No breathing** (setting, on): no breathing or voices from soldiers while paused, and the dead are always quiet. Also `#aar quiet on/off`.
