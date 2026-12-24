@@ -2,6 +2,9 @@
 
 [← Back to the front page](README.md) · [Full developer history](docs/history.md)
 
+## 0.33.5
+- Republish of 0.33.4: same mod, no change in game. (The in-game "recording started" message still reads v0.33.4; it will match from the next version.)
+
 ## 0.33.4
 - "Delete recordings after" now defaults to **30 days on a dedicated server**, so a server doesn't fill its disk. On a PC it stays **Never**, because the same folder holds your own saved downloads. A server that already saved this setting keeps its value (`#aarrec set keepdays 30` to change it).
 

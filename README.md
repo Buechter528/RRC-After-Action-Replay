@@ -7,7 +7,8 @@ see exactly what they saw.
 Built for the **Regimental Reconnaissance Company (RRC)**, open to any unit.
 
 > This repository holds the guide and documentation. The mod itself is on the Arma Reforger
-> Workshop as **RRC After Action Replay**.
+> Workshop as **RRC After Action Replay**:
+> [the Workshop page](https://reforger.armaplatform.com/workshop/6B1608179F3B3C10).
 
 ---
 

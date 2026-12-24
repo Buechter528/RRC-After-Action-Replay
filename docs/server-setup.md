@@ -59,7 +59,10 @@ To keep it manageable:
 
 ## Deleting old recordings automatically
 
-Off by default. A server admin can switch it on:
+On a dedicated server, recordings older than **30 days** are deleted by default (since 0.33.4). On a PC
+it is off (Never), because the same folder holds your own saved downloads. A server that saved its
+settings before 0.33.4 keeps the value it had (usually Never). A server admin can change it in
+Settings, or:
 
 ```
 #aarrec set keepdays 30

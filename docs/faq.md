@@ -39,8 +39,9 @@ Watching stops past 80 MB on console (150 MB on PC), or if you leave the server.
 recording, or Save it on a PC.
 
 ### How do I delete old recordings?
-In game: Files → Server → **Delete**, then **Sure?** (server admins only). Automatically: a server admin
-types `#aarrec set keepdays 30`. Or delete the files in the server's `profile/RRC_AAR` folder.
+In game: Files → Server → **Delete**, then **Sure?** (server admins only). Automatically: dedicated servers
+delete recordings older than 30 days by default; a server admin can change that in Settings or with
+`#aarrec set keepdays 30` (0 = never). Or delete the files in the server's `profile/RRC_AAR` folder.
 
 ### The replay looks wrong for something from another mod
 The replay copes with most modded vehicles, weapons and gear, but not all. Run `#aar coverage` with the
